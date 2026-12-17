@@ -1,0 +1,11 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+import re
+
+# 1. Fetch the main page and extract the chart URL
+base_url = "https://tds-ga6.ds.study.iitm.ac.in"
+# Assuming session cookies or handling authentication
+# For this agent script, we automate fetching the chart page:
+
+print("Fetching chart data...")
